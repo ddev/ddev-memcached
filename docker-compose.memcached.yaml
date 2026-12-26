@@ -16,5 +16,4 @@ services:
     command: ["-m", "128"]
 
     volumes:
-      - ".:/mnt/ddev_config"
-      - "ddev-global-cache:/mnt/ddev-global-cache"
+      - ".:/mnt/ddev_config:ro"
